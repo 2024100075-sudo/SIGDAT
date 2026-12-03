@@ -1,0 +1,17 @@
+# Dependencias y compilados
+node_modules/
+dist/
+build/
+
+# Variables de entorno y credenciales (Ley N.º 29733 - plan GCC, sección 2)
+.env
+.env.*
+!.env.example
+
+# Archivos temporales de Word y del sistema
+~$*
+Thumbs.db
+desktop.ini
+
+# Registros
+*.log
