@@ -65,7 +65,7 @@
   });
 
   function tarjeta(titulo, valor, detalle, tipo) {
-    return '<div class="tarjeta tarjeta-' + tipo + '"><span>' + titulo + '</span><strong>' + valor + '</strong><small>' + detalle + '</small></div>';
+    return '<div class="tarjeta tarjeta-' + tipo + '"><div class="tarjeta-top"><span>' + titulo + '</span><span class="tarjeta-icono">' + S.icono(({info:'reportes',peligro:'alerta',ok:'check',alerta:'reloj'})[tipo]) + '</span></div><strong>' + valor + '</strong><small>' + detalle + '</small></div>';
   }
 
   function barras(datos) {

@@ -114,7 +114,7 @@
       if (esAdmin && p.estado === 'Mantenimiento') acciones = '<button class="btn btn-sec btn-chico" data-accion="disponible" data-id="' + p.id + '">Marcar disponible</button>';
       if (esAdmin && p.estado === 'Incompleta') acciones = '<button class="btn btn-sec btn-chico" data-accion="repuesto" data-id="' + p.id + '">Accesorios repuestos</button>';
       return '<article class="prenda">' +
-        '<div class="prenda-cab"><span class="codigo">' + p.id + '</span>' + S.u.insignia(p.estado) + '</div>' +
+        '<div class="prenda-visual">' + S.icono('catalogo') + '<span>VESTIMENTA TÍPICA</span></div>' + '<div class="prenda-cab"><span class="codigo">' + p.id + '</span>' + S.u.insignia(p.estado) + '</div>' +
         '<h3>' + S.u.esc(p.nombre) + '</h3>' +
         '<p class="detalle">Danza: ' + S.u.esc(p.danza) + ' · Talla ' + S.u.esc(p.talla) + ' · ' + p.accesorios.length + ' accesorios</p>' +
         '<ul class="chips">' + p.accesorios.map(function (a) {
