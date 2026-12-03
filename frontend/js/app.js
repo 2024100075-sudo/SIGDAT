@@ -9,7 +9,7 @@ window.SIGDAT = window.SIGDAT || {};
   'use strict';
 
   const CLAVE_SESION = 'sigdat_sesion';
-  const VERSION = 'v0.1.1 (candidata)';
+  const VERSION = 'v0.1.1';
   let sesionMemoria = null;
 
   // Iconos SVG locales, sin dependencias externas.
